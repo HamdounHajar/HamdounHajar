@@ -19,7 +19,7 @@ CST Studio Suite · Keysight ADS / Momentum · MATLAB / Simulink · Atoll · Opt
 ### 🗂️ Projets
 | Projet | Domaine | Outils | Points clés |
 |---|---|---|---|
-| [Rectenna 2,45 GHz](https://github.com/HamdounHajar/rectenna-2.45GHz) | RF & antennes | CST, ADS, Python | Antenne patch S11 = −20,3 dB ; adaptation en L : efficacité RF-DC de 9,6 % à 63,2 % |
+| [Rectenna 2,45 GHz](https://github.com/HamdounHajar/rectenna-2.45GHz) | RF & antennes | CST, ADS | Antenne patch S11 = −20,3 dB ; adaptation en L : efficacité RF-DC de 9,6 % à 63,2 % |
 
 ### 📫 Contact
 [LinkedIn](https://linkedin.com/in/hajar-hamdoun) · hamdounhajar1@gmail.com
