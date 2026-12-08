@@ -19,7 +19,9 @@ CST Studio Suite · Keysight ADS / Momentum · MATLAB / Simulink · Atoll · Opt
 ### 🗂️ Projets
 | Projet | Domaine | Outils | Points clés |
 |---|---|---|---|
+| [Matrice de Butler 4×4 à 26 GHz](https://github.com/HamdounHajar/Matrice-Butler-26GHz) | RF & antennes | CST | Réseau à 4 faisceaux commutés pour la 5G mmWave (±11°, ±40°, jusqu'à 10,7 dBi) ; commande par diodes PIN (SP4T) |
 | [Rectenna 2,45 GHz](https://github.com/HamdounHajar/rectenna-2.45GHz) | RF & antennes | CST, ADS | Antenne patch S11 = −20,3 dB ; adaptation en L : efficacité RF-DC de 9,6 % à 63,2 % |
+| [Chaîne de transmission BPSK / QPSK / 8-PSK](https://github.com/HamdounHajar/chaine-transmission-psk) | Télécoms | MATLAB / Simulink | Taux d'erreur en fonction de Eb/N0 sur canal AWGN, constellations, analyse des écarts avec la théorie |
 
 ### 📫 Contact
 [LinkedIn](https://linkedin.com/in/hajar-hamdoun) · hamdounhajar1@gmail.com
